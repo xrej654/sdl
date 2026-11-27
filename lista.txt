@@ -1,9 +1,0 @@
-zrobić asset strzaly
-dodac nowy komponent do sprite'u strzaly
-
-dodac funkcje do strzlelanie (okreslic pozycje dokad strzala bezie leciała) 
-{
-obrot assetu strzaly
-kolizja 
-poruszanie strzaly
-}
